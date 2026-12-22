@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5e05f">
+  <title>לומדת דו״ח 1 – גרסת טלפון</title>
+  <link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <div class="topbar-text">
+      <span class="topbar-course">לומדת דו״ח 1</span>
+      <span class="topbar-section" id="sectionName"></span>
+    </div>
+    <button type="button" class="return-pill" id="returnPill" hidden>↩ לדף הרענון</button>
+    <div class="logos">
+      <img src="assets/madorLogo.png" id="madorLogo" alt="סמל המדור – קרדיטים">
+      <img src="assets/mashnLogo2.png" alt="סמל חיל המשא״ן">
+    </div>
+    <div class="topbar-progress"><span id="progressFill"></span></div>
+  </header>
+
+  <main id="app" aria-live="polite"></main>
+
+  <footer class="dock" id="dock" hidden>
+    <nav class="topics" id="topicNav" aria-label="נושאי הלומדה"></nav>
+    <div class="dock-buttons">
+      <button type="button" class="btn btn-secondary" id="prevBtn">→ הקודם</button>
+      <button type="button" class="btn btn-primary" id="nextBtn">הבא ←</button>
+    </div>
+  </footer>
+
+  <div class="overlay" id="zoomOverlay" hidden>
+    <button type="button" class="overlay-close" id="zoomClose" aria-label="סגירה">×</button>
+    <p class="overlay-hint">אפשר לגלול ולהתקרב עם שתי אצבעות</p>
+    <div class="zoom-scroller" id="zoomScroller"></div>
+  </div>
+
+  <div class="overlay credit-overlay" id="creditOverlay" hidden>
+    <button type="button" class="overlay-close" id="creditClose" aria-label="סגירה">×</button>
+    <img src="assets/credit.png" alt="קרדיטים ללומדה" class="credit-image">
+  </div>
+
+  <script src="mobile.js"></script>
+</body>
+</html>
